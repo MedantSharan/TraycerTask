@@ -1,4 +1,4 @@
-# AI Code Assistant
+# TRAYCER TASK
 
 A TypeScript + React application that uses OpenAI to analyze and improve code through an interactive phase-based workflow.
 
@@ -98,4 +98,5 @@ code-assistant/
 - Requires valid OpenAI API key
 - Uses GPT-3.5-turbo (can be changed to GPT-4 in backend)
 - Code changes are applied in real-time
+
 - All state managed in frontend (no database)
